@@ -1,278 +1,191 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f4ef">
-    <meta name="description"
-        content="Adithya Kukkapalli — backend engineering, APIs, data systems, and cloud-native applications.">
-    <meta property="og:title" content="Adithya Kukkapalli — Backend Engineer">
-    <meta property="og:description" content="Selected backend projects, engineering notes, and ways to connect.">
-    <meta property="og:type" content="website">
-    <title>Adithya Kukkapalli — Backend Engineer</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d0c">
+  <meta name="description" content="Adithya Kukkapalli — software developer building backend systems, APIs, data platforms and practical applications.">
+  <meta property="og:title" content="Adithya Kukkapalli — Software Developer">
+  <meta property="og:description" content="Selected engineering projects, technical skills and ways to connect.">
+  <meta property="og:type" content="website">
+  <title>Adithya Kukkapalli — Software Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="wordmark" href="#top" aria-label="Adithya Kukkapalli home">AK<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-    <header class="site-header">
-        <div class="container nav-wrap">
-            <a class="wordmark" href="#top" aria-label="Adithya Kukkapalli home">AK<span>.</span></a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-                <span class="menu-toggle-label">Menu</span>
-                <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
-            </button>
-            <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
-                <a href="#projects">Projects</a>
-                <a href="#approach">Approach</a>
-                <a href="#about">About</a>
-                <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
-            </nav>
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPMENT · BACKEND · DATA</p>
+        <h1>Building software<br>that <span>solves real problems.</span></h1>
+        <p class="hero-intro">I'm Adithya, a developer focused on backend engineering, dependable APIs, data systems and practical applications. I enjoy turning real-world workflows into useful software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
         </div>
-    </header>
+        <div class="hero-meta"><span>INTERESTS</span><p>Backend systems <b>·</b> API design <b>·</b> Databases <b>·</b> Product engineering</p></div>
+      </div>
+      <div class="hero-art reveal" role="img" aria-label="Abstract illustration of connected software services">
+        <div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-center"><span class="terminal-mark">&lt;/&gt;</span><small>BUILD / ITERATE</small></div>
+        <div class="art-node node-api"><span class="node-icon">↔</span><span>API</span></div>
+        <div class="art-node node-data"><span class="node-icon">▤</span><span>DATA</span></div>
+        <div class="art-node node-worker"><span class="node-icon">⌘</span><span>SYSTEMS</span></div>
+        <div class="art-caption">THINK · BUILD · IMPROVE</div>
+      </div>
+    </section>
 
-    <main id="main">
-        <section class="hero container" id="top">
-            <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot"></span> BACKEND ENGINEERING · APIS · DATA SYSTEMS</p>
-                <h1>Thoughtful backend systems.<br><span>Built to be useful.</span></h1>
-                <p class="hero-intro">
-                    I'm Adithya, a developer interested in building dependable APIs,
-                    data processing workflows, and practical software systems.
-                </p>
-                <div class="hero-actions">
-                    <a class="button button-dark" href="#projects">Explore selected work <span
-                            aria-hidden="true">↘</span></a>
-                    <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-                </div>
-                <div class="hero-meta">
-                    <span>FOCUS</span>
-                    <p>API design <b>·</b> Databases <b>·</b> Data pipelines <b>·</b> Cloud</p>
-                </div>
+    <section class="signal-strip" aria-label="Technical focus">
+      <div class="container signal-inner"><span class="signal-label">CURRENT TOOLKIT</span>
+        <div class="signal-items"><span>Python</span><span>Java</span><span>Django</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">SELECTED WORK / 01—05</p><h2>Projects built around<br><span class="muted-heading">real-world problems.</span></h2></div>
+        <p class="section-aside">A selection of applications, backend systems and experiments. Each project reflects a different part of my engineering journey.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-visual visual-dinehood">
+            <div class="visual-topline"><span>PRODUCT / RESTAURANT OPERATIONS</span><span>01</span></div>
+            <div class="pos-window">
+              <div class="pos-sidebar"><i></i><i></i><i></i><i></i></div>
+              <div class="pos-main"><div class="pos-heading"><b>Restaurant overview</b><span>● LIVE WORKFLOW</span></div>
+                <div class="pos-stats"><i></i><i></i><i></i></div>
+                <div class="pos-table"><span>TABLE</span><span>ORDER</span><span>STATUS</span><b>Table 04</b><b>#1042</b><em>Preparing</em><b>Table 08</b><b>#1043</b><em>Open</em></div>
+              </div>
             </div>
-            <div class="hero-art" aria-label="Abstract illustration of connected backend services" role="img">
-                <div class="art-orbit orbit-one"></div>
-                <div class="art-orbit orbit-two"></div>
-                <div class="art-center"><span class="terminal-mark">{" }</span><small>SYSTEMS / 01</small></div>
-                <div class="art-node node-api"><span class="node-icon">↔</span><span>API</span></div>
-                <div class="art-node node-data"><span class="node-icon">▤</span><span>DATA</span></div>
-                <div class="art-node node-worker"><span class="node-icon">⌘</span><span>WORKER</span></div>
-                <div class="art-caption">DESIGN · BUILD · ITERATE</div>
+            <div class="visual-foot"><span>ORDERS</span><span>BILLING</span><span>OPERATIONS</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-kicker"><span>01 / FLAGSHIP PRODUCT</span><span class="project-status">IN DEVELOPMENT</span></div>
+            <h3>DineHood <span class="project-type">Restaurant POS</span></h3>
+            <p>A restaurant point-of-sale and operations platform designed around cashier and waiter workflows. It brings order management, billing, employee operations and reporting into one connected product, with offline-aware POS requirements.</p>
+            <div class="tag-list"><span>Django REST</span><span>React</span><span>PostgreSQL</span><span>SQLite</span><span>Expo</span></div>
+            <a class="project-link" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">Explore project <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-voter">
+            <div class="visual-topline"><span>DATA / SEARCH EXPERIENCE</span><span>02</span></div>
+            <div class="voter-panel">
+              <div class="voter-title"><span>VOTER PORTAL</span><i>SEARCH RECORDS</i></div>
+              <div class="voter-search"><span>⌕</span> Search voter information… <b>↵</b></div>
+              <div class="voter-row"><i></i><span><b>Record search</b><small>Structured information</small></span><em>FOUND</em></div>
+              <div class="voter-row"><i></i><span><b>Local language data</b><small>Search and review</small></span><em>INDEXED</em></div>
             </div>
-        </section>
+            <div class="visual-foot"><span>RECORDS</span><span>DISCOVERY</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-kicker"><span>02 / INFORMATION PORTAL</span><span class="project-status">PROJECT</span></div>
+            <h3>Voter Portal</h3>
+            <p>A voter-information workflow focused on making electoral-list information easier to search and work with. The project includes document-data extraction and structured spreadsheet output.</p>
+            <div class="tag-list"><span>PDF processing</span><span>Data extraction</span><span>Excel</span><span>Search</span></div>
+            <a class="project-link" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">Explore project <span>↗</span></a>
+          </div>
+        </article>
 
-        <section class="proof-strip">
-            <div class="container proof-inner">
-                <p>WORKING WITH</p>
-                <div class="proof-items">
-                    <span>Python</span><span>FastAPI</span><span>JavaScript</span><span>SQL</span><span>Docker</span><span>Cloud
-                        services</span>
-                </div>
-            </div>
-        </section>
+        <article class="project-card reveal">
+          <div class="project-visual visual-etl">
+            <div class="visual-topline"><span>PIPELINE / DOCUMENTS</span><span>03</span></div>
+            <div class="pipeline"><div class="pipeline-box"><span>01</span><b>Ingest</b></div><div class="pipeline-arrow">→</div><div class="pipeline-box"><span>02</span><b>Transform</b></div><div class="pipeline-arrow">→</div><div class="pipeline-box"><span>03</span><b>Store</b></div></div>
+            <div class="visual-foot"><span>INGESTION</span><span>ETL WORKFLOW</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-kicker"><span>03 / DATA PIPELINES</span><span class="project-status">PROJECT</span></div>
+            <h3>Nexus Services</h3>
+            <p>A data-processing project exploring ingestion, ETL workflows, persistence and API-driven data handling.</p>
+            <div class="tag-list"><span>Node.js</span><span>Prisma</span><span>Supabase</span></div>
+            <a class="project-link" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">Explore project <span>↗</span></a>
+          </div>
+        </article>
 
-        <section class="section container" id="projects">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">SELECTED WORK / 01—03</p>
-                    <h2>Projects with a systems mindset.</h2>
-                </div>
-                <p class="section-aside">A selection of backend focused work. Project status and links will be updated
-                    as each repository is verified and documented.</p>
-            </div>
+        <article class="project-card reveal">
+          <div class="project-visual visual-graph">
+            <div class="visual-topline"><span>KNOWLEDGE / GRAPH</span><span>04</span></div>
+            <svg class="graph-art" viewBox="0 0 420 230" role="img" aria-label="Illustration of connected data entities">
+              <g class="graph-lines"><path d="M54 115 L128 56 L205 90 L278 42 L359 93 M54 115 L123 177 L205 90 L228 172 L359 93 M123 177 L228 172 L315 190 L359 93 M128 56 L228 172 M205 90 L315 190"/></g>
+              <g class="graph-nodes"><circle cx="54" cy="115" r="10"/><circle cx="128" cy="56" r="7"/><circle cx="205" cy="90" r="12"/><circle cx="278" cy="42" r="8"/><circle cx="359" cy="93" r="11"/><circle cx="123" cy="177" r="8"/><circle cx="228" cy="172" r="10"/><circle cx="315" cy="190" r="7"/></g>
+            </svg>
+            <div class="visual-foot"><span>ENTITIES</span><span>GRAPH QUERIES</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-kicker"><span>04 / KNOWLEDGE SYSTEMS</span><span class="project-status">EXPERIMENT</span></div>
+            <h3>Xpharma</h3>
+            <p>A graph-first knowledge system exploring how source information can be represented as connected, queryable pharmaceutical data.</p>
+            <div class="tag-list"><span>Python</span><span>FastAPI</span><span>KuzuDB</span><span>DuckDB</span></div>
+            <a class="project-link" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">Explore project <span>↗</span></a>
+          </div>
+        </article>
 
-            <div class="project-grid">
-                <article class="project-card project-featured">
-                    <div class="project-visual visual-etl">
-                        <div class="visual-label">PIPELINE / DOCUMENTS</div>
-                        <div class="pipeline">
-                            <div class="pipeline-box"><span>01</span><b>Upload</b></div>
-                            <div class="pipeline-arrow">→</div>
-                            <div class="pipeline-box"><span>02</span><b>Process</b></div>
-                            <div class="pipeline-arrow">→</div>
-                            <div class="pipeline-box"><span>03</span><b>Store</b></div>
-                        </div>
-                        <div class="visual-foot"><span>INGESTION</span><span>ETL WORKFLOW</span></div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-kicker"><span>01 / DATA PIPELINES</span><span
-                                class="project-status status-progress">IN PROGRESS</span></div>
-                        <h3>Nexus Services</h3>
-                        <p>A document processing backend exploring ingestion, asynchronous ETL workflows, persistence,
-                            and API-driven status tracking.</p>
-                        <div class="tag-list">
-                            <span>Node.js</span><span>Prisma</span><span>Supabase</span><span>Docker</span>
-                        </div>
-                        <a class="project-link" href="#contact" data-project-contact="Nexus Services">Discuss this
-                            project <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-finance">
+            <div class="visual-topline"><span>BACKEND / FINANCE</span><span>05</span></div>
+            <div class="finance-window"><div class="finance-head"><span>FINANCER API</span><b>API / v1</b></div><div class="finance-line"><span>Transactions</span><b>GET</b></div><div class="finance-line"><span>Categories</span><b>POST</b></div><div class="finance-line"><span>Monthly summary</span><b>GET</b></div><div class="finance-foot"><i></i><span>SPRING BOOT SERVICE</span></div></div>
+            <div class="visual-foot"><span>REST API</span><span>FINANCIAL DATA</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-kicker"><span>05 / JAVA BACKEND</span><span class="project-status">PROJECT</span></div>
+            <h3>Financer API</h3>
+            <p>A backend project built to explore financial data management, RESTful service design and Java application structure.</p>
+            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST API</span><span>SQL</span></div>
+            <a class="project-link" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">Explore project <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="note">↳ Project descriptions reflect known scope; links currently point to your GitHub profile until individual repository URLs are confirmed.</p>
+    </section>
 
-                <article class="project-card">
-                    <div class="project-visual visual-graph">
-                        <div class="visual-label">KNOWLEDGE / GRAPH</div>
-                        <svg class="graph-art" viewBox="0 0 420 230" role="img"
-                            aria-label="Illustrative graph of connected data points">
-                            <g class="graph-lines">
-                                <path
-                                    d="M54 115 L128 56 L205 90 L278 42 L359 93 M54 115 L123 177 L205 90 L228 172 L359 93 M123 177 L228 172 L315 190 L359 93 M128 56 L228 172 M205 90 L315 190" />
-                            </g>
-                            <g class="graph-nodes">
-                                <circle cx="54" cy="115" r="10" />
-                                <circle cx="128" cy="56" r="7" />
-                                <circle cx="205" cy="90" r="12" />
-                                <circle cx="278" cy="42" r="8" />
-                                <circle cx="359" cy="93" r="11" />
-                                <circle cx="123" cy="177" r="8" />
-                                <circle cx="228" cy="172" r="10" />
-                                <circle cx="315" cy="190" r="7" />
-                            </g>
-                            <g class="graph-labels"><text x="32" y="143">SOURCE</text><text x="182"
-                                    y="69">ENTITY</text><text x="333" y="122">QUERY</text></g>
-                        </svg>
-                        <div class="visual-foot"><span>INGESTION</span><span>GRAPH QUERIES</span></div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-kicker"><span>02 / KNOWLEDGE SYSTEMS</span><span
-                                class="project-status status-progress">IN PROGRESS</span></div>
-                        <h3>Xpharma</h3>
-                        <p>A graph first knowledge system focused on transforming source data into connected, queryable
-                            pharmaceutical information.</p>
-                        <div class="tag-list">
-                            <span>Python</span><span>FastAPI</span><span>KuzuDB</span><span>DuckDB</span>
-                        </div>
-                        <a class="project-link" href="#contact" data-project-contact="Xpharma">Discuss this project
-                            <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-visual visual-docs">
-                        <div class="visual-label">MEDIA / EXTRACTION</div>
-                        <div class="doc-window">
-                            <div class="doc-top"><i></i><i></i><i></i><span>media_extractor.py</span></div>
-                            <div class="doc-code"><span class="code-muted">01</span> <b>extract</b>(webpage)<br><span
-                                    class="code-muted">02</span> <b>select_best</b>(media)<br><span
-                                    class="code-muted">03</span> <b>download</b>(original)<br><span
-                                    class="code-comment"># preserve source quality</span></div>
-                        </div>
-                        <div class="visual-foot"><span>IMAGE EXTRACTION</span><span>VIDEO DOWNLOADS</span></div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-kicker"><span>03 / PYTHON BACKEND</span><span
-                                class="project-status status-progress">IN PROGRESS</span></div>
-                        <h3>Media Extractor</h3>
-                        <p>A Python based tool that extracts and downloads high quality images and videos from publicly
-                            accessible webpages, with responsive image selection, streaming downloads, retries, and
-                            structured metadata.</p>
-                        <div class="tag-list">
-                            <span>Python</span><span>Requests</span><span>BeautifulSoup4</span><span>HTTP
-                                streaming</span><span>JSON logging</span>
-                        </div>
-                        <a class="project-link" href="#contact" data-project-contact="Media Extractor">Discuss this
-                            project <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-            </div>
-            <p class="note"><span aria-hidden="true">↳</span> These are project summaries, not production-readiness
-                claims.</p>
-        </section>
-
-        <section class="approach-section" id="approach">
-            <div class="container approach-layout">
-                <div>
-                    <p class="eyebrow">ENGINEERING APPROACH</p>
-                    <h2>Beyond making<br>the endpoint work.</h2>
-                    <p class="approach-intro">I want to understand what happens around the API, too: how data moves, how
-                        failures are handled, and how a system can be maintained by someone else.</p>
-                </div>
-                <div class="principles">
-                    <article class="principle"><span class="principle-no">01</span>
-                        <div>
-                            <h3>Clear API contracts</h3>
-                            <p>Predictable request and response shapes, useful errors, and documentation that helps
-                                people integrate confidently.</p>
-                        </div><span class="principle-symbol">↗</span>
-                    </article>
-                    <article class="principle"><span class="principle-no">02</span>
-                        <div>
-                            <h3>Data integrity</h3>
-                            <p>Thoughtful schema design, validation, and persistence choices that match the workflow.
-                            </p>
-                        </div><span class="principle-symbol">⌘</span>
-                    </article>
-                    <article class="principle"><span class="principle-no">03</span>
-                        <div>
-                            <h3>Operational thinking</h3>
-                            <p>Testing, configuration hygiene, logs, and deployment practices that make software easier
-                                to run.</p>
-                        </div><span class="principle-symbol">◎</span>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section container about-section" id="about">
-            <div class="about-label">
-                <p class="eyebrow">A LITTLE ABOUT ME</p>
-                <div class="about-mark">
-                    <img src="assets/projects/portfolio_pic.png" alt="Adithya Kukkapalli — Backend Developer">
-                </div>
-
-            </div>
-            <div class="about-copy">
-                <h2>Curious about how software works under the hood.</h2>
-                <p>I'm Adithya Kukkapalli, an early career developer building experience in backend engineering. I enjoy
-                    working with APIs, databases, data pipelines, and the practical details that turn an idea into a
-                    working application.</p>
-                <p>This portfolio is a living record of what I'm learning, building, and improving. I aim to document
-                    the reasoning behind the work not just the technologies used.</p>
-                <div class="skill-groups">
-                    <div><span>BACKEND</span>
-                        <p>Python · FastAPI · REST APIs · Node.js</p>
-                    </div>
-                    <div><span>DATA</span>
-                        <p>SQL · Relational databases · Graph data</p>
-                    </div>
-                    <div><span>ENGINEERING</span>
-                        <p>Git · Docker · Testing · Cloud fundamentals</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact-section" id="contact">
-            <div class="container contact-inner">
-                <p class="eyebrow">HAVE A PROJECT OR ROLE IN MIND?</p>
-                <h2>Let's build something<br><span>that works well.</span></h2>
-                <p>I'm open to conversations about backend development, software engineering, and useful technical
-                    projects.</p>
-                <div class="contact-actions">
-                    <a class="button button-light" href="mailto:adithyakukkapalli@gmail.com" id="email-link">Send me an
-                        email <span aria-hidden="true">↗</span></a>
-                    <a class="contact-social" href="https://github.com/adithyagurusai" id="github-link" target="_blank"
-                        rel="noreferrer">GitHub ↗</a>
-                    <a class="contact-social" href="https://www.linkedin.com/in/adithyakukkapalli" id="linkedin-link"
-                        target="_blank" rel="noreferrer">LinkedIn ↗</a>
-                </div>
-                </p>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="wordmark footer-mark" href="#top">AK<span>.</span></a>
-            <a href="#top">Back to top ↑</a>
-            <p class="footer-copyright">
-          © 2026 Adithya Kukkapalli. All rights reserved.
-        </p>
+    <section class="skills-section" id="skills">
+      <div class="container skills-layout">
+        <div class="skills-intro reveal"><p class="eyebrow">TOOLS & TECHNOLOGIES</p><h2>The tools I use<br><span class="muted-heading">to build and learn.</span></h2><p>My current toolkit spans backend development, data storage and modern application delivery. I keep expanding it through hands-on projects.</p></div>
+        <div class="skills-grid reveal">
+          <article class="skill-card"><span class="skill-index">01</span><h3>Backend</h3><p>Python · Java · FastAPI · Django REST Framework · Spring Boot · Node.js</p></article>
+          <article class="skill-card"><span class="skill-index">02</span><h3>Frontend & mobile</h3><p>HTML · CSS · JavaScript · React · TypeScript · Expo</p></article>
+          <article class="skill-card"><span class="skill-index">03</span><h3>Databases</h3><p>PostgreSQL · MySQL · SQLite · Supabase · Prisma</p></article>
+          <article class="skill-card"><span class="skill-index">04</span><h3>Tools & delivery</h3><p>Git · Docker · REST APIs · Cloud deployment · Testing</p></article>
         </div>
-    </footer>
+      </div>
+    </section>
+
+    <section class="section container about-section" id="about">
+      <div class="about-label reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><div class="about-mark"><img src="assets/projects/portfolio_pic.png" alt="Adithya Kukkapalli"></div><span class="photo-caption">ADITHYA KUKKAPALLI / DEVELOPER</span></div>
+      <div class="about-copy reveal">
+        <h2>Curious about how software works under the hood.</h2>
+        <p>I'm Adithya Kukkapalli, an early-career software developer interested in backend engineering and building practical products. I enjoy working with APIs, databases, data workflows and the details that turn an idea into a working application.</p>
+        <p>From restaurant operations software to data-focused tools, I use projects to learn by building, test ideas and improve my engineering fundamentals.</p>
+        <div class="about-facts"><div><span>EDUCATION</span><b>B.Tech — Computer Science</b></div><div><span>FOCUS</span><b>Backend & product engineering</b></div><div><span>BASED IN</span><b>India</b></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner reveal">
+      <p class="eyebrow">HAVE A PROJECT OR ROLE IN MIND?</p><h2>Let's build something<br><span>meaningful.</span></h2>
+      <p>I'm open to conversations about software development, backend engineering and useful technical projects.</p>
+      <div class="contact-actions"><a class="button button-light" href="mailto:adithyakukkapalli@gmail.com" id="email-link">Send me an email <span>↗</span></a><a class="contact-social" href="https://github.com/adithyagurusai" target="_blank" rel="noreferrer">GitHub ↗</a><a class="contact-social" href="https://www.linkedin.com/in/adithyakukkapalli" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="wordmark footer-mark" href="#top">AK<span>.</span></a><span>Designed & built with care.</span><p>© <span id="year">2026</span> Adithya Kukkapalli.</p><a href="#top">Back to top ↑</a></div></footer>
 </body>
-
 </html>
